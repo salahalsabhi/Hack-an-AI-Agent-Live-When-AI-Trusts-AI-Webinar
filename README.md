@@ -867,9 +867,9 @@ No unauthorized systems should be targeted.
 
 ---
 
-LinkedIn: []
+LinkedIn: [https://www.linkedin.com/feed/update/urn:li:activity:7499029617559728128/]
 
-X: []
+X: [https://x.com/charisma1385/status/2093259200176533556]
 
 ---
 
